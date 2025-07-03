@@ -1,0 +1,14 @@
+@import "tailwindcss/preflight";
+@tailwind utilities;
+
+body {
+  background-color: #222222;
+  color: #dddddd;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+canvas {
+  display: block;
+}
